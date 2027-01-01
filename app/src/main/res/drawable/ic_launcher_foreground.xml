@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pure typographic text-only wordmark "R." centered safely inside the 66dp adaptive zone -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp geometric "R" letterform with evenOdd counter cutout -->
+    <path
+        android:fillColor="#F5F7FA"
+        android:fillType="evenOdd"
+        android:pathData="M34,34 L54.5,34 C61.2,34 65.5,37.8 65.5,43.8 C65.5,48.6 62.7,52.0 58.1,53.2 L66.2,72 L58.4,72 L51.1,54.2 L41.2,54.2 L41.2,72 L34,72 Z M41.2,40.4 L41.2,48.1 L53.6,48.1 C56.7,48.1 58.4,46.6 58.4,44.2 C58.4,41.8 56.7,40.4 53.6,40.4 Z" />
+    <!-- Subtle typographic period accent (soft teal) -->
+    <path
+        android:fillColor="#7CC0BC"
+        android:pathData="M71.5,64.8 A3.8,3.8 0 1,0 71.5,72.4 A3.8,3.8 0 1,0 71.5,64.8 Z" />
+</vector>

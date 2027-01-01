@@ -1,0 +1,267 @@
+<resources>
+    <string name="app_name">Routa</string>
+    <string name="brand_wordmark">Routa</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الحسابات</string>
+    <string name="nav_add">إضافة</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Common -->
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_copied">تم النسخ</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_continue">متابعة</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_done">تم</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_import">استيراد</string>
+    <string name="action_export">تصدير</string>
+    <string name="action_more_options">خيارات إضافية</string>
+    <string name="action_search">بحث</string>
+    <string name="action_unlock">فتح القفل</string>
+    <string name="action_generate_next">الرمز التالي</string>
+    <string name="action_paste">لصق</string>
+
+    <!-- Home -->
+    <string name="search_placeholder">ابحث باسم الخدمة أو الحساب أو المجموعة</string>
+    <string name="empty_home_title">خزنتك جاهزة</string>
+    <string name="empty_home_subtitle">أضف أول حساب للتحقق بخطوتين عبر مسح رمز QR أو إدخال المفتاح يدوياً أو استيراد نسخة احتياطية مشفرة. جميع البيانات تبقى محلياً دون إنترنت.</string>
+    <string name="empty_home_cta">إضافة حساب</string>
+    <string name="empty_home_scan_cta">مسح رمز QR</string>
+    <string name="empty_search_title">لا توجد نتائج مطابقة</string>
+    <string name="empty_search_subtitle">جرّب اسم خدمة أو بريداً إلكترونياً أو مجموعة أخرى.</string>
+    <string name="filter_all">الكل</string>
+    <string name="sort_custom">الترتيب المخصص</string>
+    <string name="sort_alphabetical">أبجدياً</string>
+    <string name="sort_recently_used">المستخدم مؤخراً</string>
+    <string name="menu_sort">ترتيب حسب</string>
+    <string name="menu_scan_qr">مسح رمز QR</string>
+    <string name="menu_manual_entry">إدخال يدوي</string>
+    <string name="menu_import_backup">استيراد الحسابات</string>
+    <string name="menu_export_backup">تصدير نسخة احتياطية</string>
+    <string name="section_pinned">مثبّت</string>
+    <string name="section_all_accounts">جميع الحسابات</string>
+    <string name="pin_account">تثبيت في الأعلى</string>
+    <string name="unpin_account">إلغاء التثبيت</string>
+    <string name="favorite_account">إضافة إلى المفضلة</string>
+    <string name="unfavorite_account">إزالة من المفضلة</string>
+    <string name="view_details">تفاصيل الحساب</string>
+    <string name="code_copied_snackbar">تم نسخ الرمز إلى الحافظة</string>
+    <string name="code_copied_clear_snackbar">تم نسخ الرمز • يُمسح خلال %1$d ث</string>
+    <string name="expiring_soon">على وشك الانتهاء</string>
+    <string name="hotp_counter_label">العدّاد %1$d</string>
+    <string name="offline_badge">دون إنترنت</string>
+    <string name="accounts_count">%1$d حسابات</string>
+    <string name="account_count_single">حساب واحد</string>
+    <string name="seconds_short">%1$dث</string>
+    <string name="codes_hidden_label">اضغط للإظهار</string>
+    <string name="clipboard_cleared_label">تم مسح الحافظة</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">المفضلة</string>
+    <string name="empty_favorites_title">لا توجد مفضلات بعد</string>
+    <string name="empty_favorites_subtitle">ميّز الحسابات التي تستخدمها كثيراً بنجمة أو ثبّتها للوصول السريع.</string>
+    <string name="section_favorites">المميّزة بنجمة</string>
+
+    <!-- Add Account -->
+    <string name="add_title">إضافة حساب</string>
+    <string name="add_subtitle">اختر طريقة إضافة الرمز محلياً</string>
+    <string name="add_method_qr_title">مسح رمز QR</string>
+    <string name="add_method_qr_desc">وجّه الكاميرا نحو رمز otpauth القياسي</string>
+    <string name="add_method_manual_title">إدخال يدوي</string>
+    <string name="add_method_manual_desc">أدخل اسم الخدمة والحساب ومفتاح Base32 السري</string>
+    <string name="add_method_import_title">استيراد نسخة احتياطية</string>
+    <string name="add_method_import_desc">استعادة ملف .routa مشفر أو تصدير otpauth</string>
+    <string name="manual_entry_title">إدخال يدوي</string>
+    <string name="field_issuer">اسم الخدمة / الجهة</string>
+    <string name="field_issuer_hint">مثال: GitHub أو Google أو Proton</string>
+    <string name="field_account">اسم الحساب / البريد الإلكتروني</string>
+    <string name="field_account_hint">مثال: you@example.com</string>
+    <string name="field_secret">المفتاح السري (Base32)</string>
+    <string name="field_secret_hint">JBSWY3DPEHPK3PXP</string>
+    <string name="field_group">المجموعة (اختياري)</string>
+    <string name="field_group_hint">مثال: العمل، المالية، شخصي</string>
+    <string name="field_type">نوع المصادقة</string>
+    <string name="field_algorithm">خوارزمية التجزئة</string>
+    <string name="field_digits">عدد الأرقام</string>
+    <string name="field_period">الفترة الزمنية</string>
+    <string name="field_counter">العدّاد الابتدائي</string>
+    <string name="field_pin_toggle">تثبيت في أعلى الرئيسية</string>
+    <string name="field_favorite_toggle">إضافة إلى المفضلة</string>
+    <string name="digits_value">%1$d أرقام</string>
+    <string name="period_value">%1$d ثانية</string>
+    <string name="save_account">حفظ الحساب</string>
+    <string name="advanced_options">إعدادات الرمز</string>
+    <string name="show_secret">إظهار المفتاح</string>
+    <string name="hide_secret">إخفاء المفتاح</string>
+    <string name="account_saved">تم حفظ الحساب بأمان</string>
+    <string name="account_updated">تم تحديث الحساب</string>
+    <string name="account_deleted">تم حذف الحساب</string>
+
+    <!-- Validation errors -->
+    <string name="error_issuer_required">يرجى إدخال اسم الخدمة أو الجهة.</string>
+    <string name="error_secret_required">يرجى إدخال المفتاح السري بصيغة Base32.</string>
+    <string name="error_secret_invalid_chars">المفتاح يحتوي على رموز غير صالحة. يُسمح فقط بالحروف A–Z والأرقام 2–7.</string>
+    <string name="error_secret_too_short">المفتاح قصير جداً. أدخل 8 أحرف Base32 على الأقل.</string>
+    <string name="error_secret_invalid_padding">تعذّر فك ترميز المفتاح بصيغة Base32.</string>
+    <string name="error_counter_invalid">أدخل رقماً صحيحاً غير سالب للعدّاد.</string>
+    <string name="error_qr_invalid">رمز QR هذا لا يمثّل رابط otpauth:// صالحاً.</string>
+    <string name="error_qr_unsupported">نوع الرمز غير مدعوم. يُدعم فقط TOTP و HOTP.</string>
+    <string name="duplicate_title">تم اكتشاف حساب مكرر</string>
+    <string name="duplicate_message">يوجد حساب بنفس المفتاح السري أو نفس الخدمة والبريد (%1$s). هل تريد إضافته رغم ذلك؟</string>
+    <string name="duplicate_add_anyway">إضافة رغم ذلك</string>
+
+    <!-- QR Scanner -->
+    <string name="qr_title">مسح رمز QR</string>
+    <string name="qr_hint">وجّه رمز otpauth QR داخل الإطار</string>
+    <string name="qr_camera_permission_title">يلزم إذن الكاميرا</string>
+    <string name="qr_camera_permission_desc">يستخدم Routa الكاميرا محلياً فقط لقراءة رموز QR دون حفظ أو رفع أي صور.</string>
+    <string name="qr_grant_permission">السماح بالكاميرا</string>
+    <string name="qr_open_settings">فتح الإعدادات</string>
+    <string name="qr_torch_on">تشغيل الإضاءة</string>
+    <string name="qr_torch_off">إطفاء الإضاءة</string>
+    <string name="qr_confirm_title">تأكيد الحساب</string>
+    <string name="qr_confirm_subtitle">راجع البيانات المستخرجة قبل حفظها في الخزنة المشفرة.</string>
+    <string name="qr_camera_unavailable">معاينة الكاميرا غير متوفرة على هذا الجهاز. يمكنك إدخال المفتاح يدوياً.</string>
+    <string name="qr_switch_manual">الإدخال اليدوي</string>
+    <string name="qr_paste_uri">لصق رابط otpauth://</string>
+    <string name="qr_paste_uri_title">استيراد من رابط</string>
+    <string name="qr_paste_uri_hint">otpauth://totp/Issuer:user@example.com?secret=…</string>
+
+    <!-- Account Details -->
+    <string name="detail_title">تفاصيل الحساب</string>
+    <string name="detail_current_code">الرمز الحالي</string>
+    <string name="detail_configuration">الإعدادات</string>
+    <string name="detail_type">نوع الرمز</string>
+    <string name="detail_algorithm">الخوارزمية</string>
+    <string name="detail_digits">طول الرمز</string>
+    <string name="detail_period">مدة التحديث</string>
+    <string name="detail_counter">العدّاد الحالي</string>
+    <string name="detail_group">المجموعة</string>
+    <string name="detail_no_group">بدون مجموعة</string>
+    <string name="detail_last_used">آخر استخدام</string>
+    <string name="detail_never_used">لم يُستخدم بعد</string>
+    <string name="detail_created">تاريخ الإضافة</string>
+    <string name="detail_edit_account">تعديل الحساب</string>
+    <string name="detail_delete_account">حذف الحساب</string>
+    <string name="delete_dialog_title">حذف الحساب؟</string>
+    <string name="delete_dialog_message">هل تريد حذف %1$s (%2$s) من Routa؟ تأكد من وجود طريقة بديلة لتسجيل الدخول قبل الحذف.</string>
+    <string name="edit_dialog_title">تعديل الحساب</string>
+    <string name="detail_not_found">الحساب غير موجود</string>
+    <string name="detail_next_counter_done">تمت زيادة العدّاد</string>
+    <string name="detail_resync_counter">إعادة تعيين العدّاد</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="settings_section_security">الأمان والخصوصية</string>
+    <string name="settings_section_accounts">الحسابات والنسخ الاحتياطي</string>
+    <string name="settings_section_general">عام</string>
+
+    <string name="setting_theme">السمة</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="setting_dynamic_color">الألوان الديناميكية</string>
+    <string name="setting_dynamic_color_desc">مطابقة ألوان خلفية الجهاز (Android 12+)</string>
+    <string name="setting_accent_color">لون التمييز</string>
+    <string name="accent_blue">أزرق هادئ</string>
+    <string name="accent_teal">تركوازي ناعم</string>
+    <string name="accent_lavender">بنفسجي هادئ</string>
+    <string name="accent_slate">رمادي مزرق</string>
+    <string name="accent_sage">أخضر هادئ</string>
+
+    <string name="setting_app_lock">قفل التطبيق</string>
+    <string name="setting_app_lock_desc">طلب المصادقة قبل عرض رموز التحقق</string>
+    <string name="setting_app_lock_unavailable">لا يوجد قفل شاشة أو بصمة مفعّلة على الجهاز</string>
+    <string name="setting_biometric">الفتح بالبصمة</string>
+    <string name="setting_biometric_desc">استخدام البصمة أو الوجه مع بديل رمز الجهاز</string>
+    <string name="setting_lock_timeout">مهلة القفل التلقائي</string>
+    <string name="timeout_immediate">فوراً</string>
+    <string name="timeout_30s">30 ثانية</string>
+    <string name="timeout_1m">دقيقة واحدة</string>
+    <string name="timeout_5m">5 دقائق</string>
+    <string name="timeout_never">أبداً</string>
+    <string name="timeout_15s">15 ثانية</string>
+    <string name="setting_hide_switcher">إخفاء الرموز في الخلفية</string>
+    <string name="setting_hide_switcher_desc">حجب الرموز عند مغادرة التطبيق</string>
+    <string name="setting_screenshot_protection">حماية لقطات الشاشة</string>
+    <string name="setting_screenshot_protection_desc">منع لقطات وتسجيل الشاشة (FLAG_SECURE)</string>
+    <string name="setting_screenshot_protection_debug">متوقفة في نسخة التطوير فقط • مفعّلة في نسخة الإنتاج</string>
+    <string name="setting_clipboard_timeout">مهلة مسح الحافظة</string>
+
+    <string name="setting_import_accounts">استيراد الحسابات</string>
+    <string name="setting_import_accounts_desc">من نسخة .routa مشفرة أو Aegis JSON أو روابط otpauth</string>
+    <string name="setting_export_backup">تصدير نسخة احتياطية مشفرة</string>
+    <string name="setting_export_backup_desc">مشفرة بـ AES-256-GCM بكلمة المرور</string>
+    <string name="setting_manage_groups">إدارة المجموعات</string>
+    <string name="setting_manage_groups_desc">%1$d مجموعات مخصصة</string>
+    <string name="setting_duplicate_detection">اكتشاف الحسابات المكررة</string>
+    <string name="setting_duplicate_detection_desc">التحذير قبل حفظ مفاتيح أو حسابات متطابقة</string>
+
+    <string name="setting_language">اللغة</string>
+    <string name="language_system">حسب النظام</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+    <string name="setting_haptics">الاهتزاز التفاعلي</string>
+    <string name="setting_haptics_desc">استجابة خفيفة عند النسخ والتنقل</string>
+    <string name="setting_animations">الحركات والانتقالات</string>
+    <string name="setting_animations_desc">حلقات عدّ تنازلي سلسة وانتقالات ناعمة</string>
+    <string name="setting_default_sort">الترتيب الافتراضي</string>
+    <string name="setting_about">حول Routa</string>
+    <string name="setting_about_desc">الإصدار %1$s • يعمل بالكامل دون إنترنت</string>
+    <string name="setting_licenses">التراخيص مفتوحة المصدر</string>
+    <string name="setting_privacy">سياسة الخصوصية</string>
+
+    <!-- Backup & Restore -->
+    <string name="backup_export_title">تصدير نسخة احتياطية مشفرة</string>
+    <string name="backup_export_warning">اختر كلمة مرور قوية. لا يمكن استعادة النسخة الاحتياطية إذا نسيت كلمة المرور.</string>
+    <string name="backup_password_label">كلمة مرور النسخة</string>
+    <string name="backup_password_confirm_label">تأكيد كلمة المرور</string>
+    <string name="backup_password_mismatch">كلمتا المرور غير متطابقتين.</string>
+    <string name="backup_password_short">يجب أن تتكون كلمة المرور من 8 أحرف على الأقل.</string>
+    <string name="backup_password_strength_weak">ضعيفة</string>
+    <string name="backup_password_strength_fair">متوسطة</string>
+    <string name="backup_password_strength_strong">قوية</string>
+    <string name="backup_export_empty">أضف حساباً واحداً على الأقل قبل إنشاء نسخة احتياطية.</string>
+    <string name="backup_export_success">تم حفظ النسخة المشفرة (%1$d حسابات)</string>
+    <string name="backup_export_error">تعذّر حفظ ملف النسخة الاحتياطية.</string>
+    <string name="backup_import_password_title">فك تشفير النسخة</string>
+    <string name="backup_import_password_desc">أدخل كلمة المرور التي استُخدمت عند إنشاء النسخة الاحتياطية.</string>
+    <string name="backup_import_decrypt">فك التشفير</string>
+    <string name="backup_import_wrong_password">كلمة المرور غير صحيحة أو الملف تالف.</string>
+    <string name="backup_import_preview_title">مراجعة الاستيراد</string>
+    <string name="backup_import_preview_summary">تم العثور على %1$d حسابات (%2$d مكرر).</string>
+    <string name="backup_import_skip_duplicates">تخطي المكرر (موصى به)</string>
+    <string name="backup_import_keep_all">استيراد الكل بما فيها المكرر</string>
+    <string name="backup_import_success">تم استيراد %1$d حسابات (تخطي %2$d)</string>
+    <string name="backup_import_error">ملف النسخة الاحتياطية غير مدعوم أو غير قابل للقراءة.</string>
+    <string name="backup_plaintext_warning">تم اكتشاف ملف غير مشفر. احذف الملف الأصلي بعد الاستيراد لحماية مفاتيحك.</string>
+
+    <!-- Groups management -->
+    <string name="groups_title">إدارة المجموعات</string>
+    <string name="groups_empty">لا توجد مجموعات مخصصة بعد. يمكنك تعيين مجموعة عند إضافة حساب أو تعديله.</string>
+    <string name="groups_rename_hint">اسم المجموعة الجديد</string>
+    <string name="groups_delete_note">حذف المجموعة يُبقي الحسابات بدون مجموعة.</string>
+
+    <!-- Lock & Privacy -->
+    <string name="lock_title">مقفل</string>
+    <string name="lock_subtitle">تحقق من هويتك للوصول إلى رموز التحقق الخاصة بك.</string>
+    <string name="biometric_prompt_title">فتح Routa</string>
+    <string name="biometric_prompt_subtitle">قم بالمصادقة لعرض رموز التحقق بخطوتين</string>
+    <string name="lock_error_cancelled">تم إلغاء المصادقة. اضغط فتح القفل للمحاولة مجدداً.</string>
+
+    <!-- About / Privacy / Licenses -->
+    <string name="about_body">Routa هو تطبيق للتحقق بخطوتين يعمل بالكامل دون إنترنت، مزود بتشفير Android Keystore AES-256-GCM ودعم RFC 6238 TOTP و RFC 4226 HOTP، بدون أي أذونات إنترنت أو إعلانات، وتصميم Material 3 Expressive.</string>
+    <string name="about_version">الإصدار %1$s</string>
+    <string name="privacy_body">يعمل Routa بالكامل دون إنترنت. لا يطلب إذن الإنترنت، ولا يجمع بيانات استخدام، ولا يعرض إعلانات، ولا يرسل أي أسرار أو رموز خارج جهازك.\n\nيتم تشفير المفاتيح السرية وأسماء الخدمات والمعرّفات محلياً باستخدام Android Keystore (AES-256-GCM) قبل حفظها في قاعدة البيانات المحلية Room.\n\nيُستخدم إذن الكاميرا فقط لمسح رموز QR في الذاكرة دون حفظ أي صور أو مشاركتها.\n\nملفات النسخ الاحتياطي .routa محمية باشتقاق PBKDF2-HMAC-SHA256 (210,000 دورة) وتشفير AES-256-GCM الموثق بكلمة المرور التي تختارها.</string>
+    <string name="licenses_body">• AndroidX (Jetpack Compose, Material 3, Room, Navigation, DataStore, CameraX, Biometric) — Apache License 2.0\n\n• ZXing Core (offline QR decoding) — Apache License 2.0\n\n• Kotlin Coroutines — Apache License 2.0\n\n• IBM Plex Sans Arabic — SIL Open Font License 1.1\n\n• Plus Jakarta Sans — SIL Open Font License 1.1\n\n• JetBrains Mono — SIL Open Font License 1.1</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Routa",
+  "description": "Offline two-factor authenticator with encrypted local storage, QR scanning, biometric lock, and Material 3 Expressive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
